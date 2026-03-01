@@ -1,53 +1,83 @@
-> Edited for use in IDX on 07/09/12
+# music-ui
 
-# Welcome to your Expo app 👋
+![React Native](https://img.shields.io/badge/React_Native-0.81-61DAFB?logo=react&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-54-000020?logo=expo&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178C6?logo=typescript&logoColor=white)
+![NativeWind](https://img.shields.io/badge/NativeWind-4.2-38BDF8?logo=tailwindcss&logoColor=white)
+![License](https://img.shields.io/badge/License-MIT-green)
+![Status](https://img.shields.io/badge/Status-MVP-yellow)
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+## 📖 Overview
 
-## Get started
+**music-ui** is a Spotify-inspired mobile application UI built with React Native and Expo. It demonstrates a polished, dark-themed music streaming interface — including authentication screens, genre browsing, music cards, and tab-based navigation — targeting both Android and Web platforms.
 
-#### Android
+The project addresses the challenge of building a cohesive, production-quality mobile UI from scratch, using modern tooling and utility-first styling within the React Native ecosystem.
 
-Android previews are defined as a `workspace.onStart` hook and started as a vscode task when the workspace is opened/started.
+## 🛠 Tech Stack
 
-Note, if you can't find the task, either:
-- Rebuild the environment (using command palette: `IDX: Rebuild Environment`), or
-- Run `npm run android -- --tunnel` command manually run android and see the output in your terminal. The device should pick up this new command and switch to start displaying the output from it.
+| Layer | Technology |
+|---|---|
+| Framework | React Native 0.81 + Expo 54 |
+| Language | TypeScript 5.9 |
+| Routing | Expo Router (file-based) |
+| Styling | NativeWind 4 (TailwindCSS for React Native) |
+| Icons | @expo/vector-icons (Ionicons) |
+| Navigation | React Navigation (Bottom Tabs) |
+| Platform | Android · Web |
 
-In the output of this command/task, you'll find options to open the app in a
+## ✨ Features
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+- **Authentication flow** — Login and Register screens with toggle between forms, simulated async login, and navigation to the main dashboard.
+- **Music card component** — Reusable `MusicCard` component displaying track title, artist, genre icon, and a play button.
+- **Genre browser** — `TipoMusicaComponent` lists curated musical genres (Rock, Pop, Hip-Hop, Jazz, Electronic) with tap-to-play navigation.
+- **Info panel** — `InfoComponent` surfaces top artists, favourite tracks, and personalised playlists in a structured card layout.
+- **Tab navigation dashboard** — File-based routing with a bottom-tab layout for seamless in-app navigation.
+- **Dark theme** — Consistent Spotify-inspired dark palette applied globally via NativeWind utility classes.
 
-You'll also find options to open the app's developer menu, reload the app, and more.
+## ⚙️ Technical Decisions
 
-#### Web
+- **Expo Router over React Navigation manually configured** — File-based routing reduces boilerplate, enforces a clear directory structure, and enables deep linking out of the box without additional configuration.
+- **NativeWind (TailwindCSS) over StyleSheet API** — Utility-first classes accelerate UI iteration, keep component files concise, and provide design-system consistency without managing a separate theme object.
 
-Web previews will be started and managred automatically. Use the toolbar to manually refresh.
+## 🚀 Installation
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
+**Prerequisites:** Node.js ≥ 18, npm ≥ 9, and the [Expo Go](https://expo.dev/go) app on your device or an Android emulator.
 
 ```bash
-npm run reset-project
+# 1. Clone the repository
+git clone https://github.com/Diego31-10/music-ui.git
+cd music-ui
+
+# 2. Install dependencies
+npm install
+
+# 3. Start the development server
+npm start
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## 📱 Usage
 
-## Learn more
+| Command | Description |
+|---|---|
+| `npm start` | Start Expo dev server (scan QR with Expo Go) |
+| `npm run android` | Launch on connected Android device / emulator |
+| `npm run web` | Open in browser |
+| `npm run lint` | Run ESLint |
 
-To learn more about developing your project with Expo, look at the following resources:
+After launching, the app opens on the **Login / Register** screen. Enter any credentials and tap **Inicia Sesión** to navigate to the main dashboard, where you can browse music genres and explore the info panel.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## 🎓 Learning Outcomes
 
-## Join the community
+- Applied **file-based routing** with Expo Router to structure a multi-screen mobile application without manual navigator configuration.
+- Integrated **NativeWind** into a React Native + TypeScript project, including proper Metro and Babel configuration.
+- Practised **component decomposition** — separating concerns into focused, reusable components (`MusicCard`, `LoginForm`, `RegisterForm`, `TipoMusicaComponent`, `InfoComponent`).
+- Gained hands-on experience targeting both **Android and Web** from a single React Native codebase using Expo's universal platform support.
 
-Join our community of developers creating universal apps.
+## 👤 Author
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+**Diego Torres**
+- GitHub: [@Diego31-10](https://github.com/Diego31-10)
+
+## 📄 License
+
+This project is licensed under the [MIT License](./LICENSE) © 2026 Diego Torres.
